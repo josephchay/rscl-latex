@@ -120,6 +120,23 @@
 \let\hrefWithoutArrow\href
 \renewcommand{\href}[2]{\hrefWithoutArrow{#1}{\ifthenelse{\equal{#2}{}}{ }{#2 }\raisebox{.15ex}{\footnotesize \faExternalLink*}}}
 
+% Keep entry text clear of the date column
+\usepackage{etoolbox}
+\newif\ifafterdate
+\AtBeginEnvironment{twocolentry}{\global\afterdatefalse}
+\AfterEndEnvironment{twocolentry}{\global\afterdatetrue}
+\renewenvironment{onecolentry}{%
+    \def\entryrightgap{0.2cm + 0.00001cm}%
+    \ifafterdate % an entry body, i.e. it follows a dated title
+        \global\afterdatefalse
+        \def\entryrightgap{4.2cm}% <- width kept free on the right
+        \raggedright
+    \fi
+    \begin{adjustwidth}{0.2cm + 0.00001cm}{\entryrightgap}%
+}{%
+    \end{adjustwidth}%
+}
+
 \begin{document}
     \newcommand{\AND}{\unskip
         \cleaders\copy\ANDbox\hskip\wd\ANDbox
@@ -705,6 +722,38 @@
     
     \begin{firstprojectentry}
     \begin{twocolentry}{
+        \textit{Sep 2026 -- present}
+    }
+        \textbf{Media Albums, Organization}
+    \end{twocolentry}
+    \vspace{0.10cm}
+    \begin{onecolentry}
+        \textit{Documentings, Controversies, References, Traditionizing and Culturing, Examples}
+        \begin{highlights}
+            \item Intention: Spiritualizing perspectives, Analyzing media and gossips, Grouping similars
+            \item Access: \hrefWithoutArrow{https://discord.gg/hqc6HCpH2}{Library}, \hrefWithoutArrow{https://discord.gg/XKzACYN85}{Library 2}
+        \end{highlights}
+    \end{onecolentry}
+    \end{firstprojectentry}
+    
+    
+    \begin{projectentry}
+    \begin{twocolentry}{
+        \textit{Jul 2025 -- Dec 2026}
+    }
+        \textbf{Resume and Cover Letter Formatter, Template}
+    \end{twocolentry}
+    \vspace{0.10cm}
+    \begin{onecolentry}
+        \textit{LaTeX, Documentation, Academic Writing, Formatting}
+        \begin{highlights}
+            \item Access: \hrefWithoutArrow{https://github.com/josephchay/rscl-latex/tree/develop}{Code \& Documentation}
+        \end{highlights}
+    \end{onecolentry}
+    \end{projectentry}
+
+    \begin{projectentry}
+    \begin{twocolentry}{
         \textit{10\textsuperscript{th} Dec 2026}
     }
         \textbf{Computer Vision, Worthy Collection}
@@ -716,7 +765,7 @@
             \item Access: \hrefWithoutArrow{https://github.com/josephchay/cv-worthy}{List}
         \end{highlights}
     \end{onecolentry}
-    \end{firstprojectentry}
+    \end{projectentry}
 
     \begin{projectentry}
     \begin{twocolentry}{
@@ -866,6 +915,21 @@
         \textit{Web Design and Development, Mention-worthy, Projects}
         \begin{highlights}
             \item Access: \hrefWithoutArrow{https://github.com/josephchay/web-des-dev-worthy}{List}
+        \end{highlights}
+    \end{onecolentry}
+    \end{projectentry}
+    
+    \begin{projectentry}
+    \begin{twocolentry}{
+        \textit{Sep 2025}
+    }
+        \textbf{Research and Proposal Formatter, Template}
+    \end{twocolentry}
+    \vspace{0.10cm}
+    \begin{onecolentry}
+        \textit{LaTeX, Documentation, Academic Writing, Formatting}
+        \begin{highlights}
+            \item Access: \hrefWithoutArrow{https://github.com/josephchay/rp-latex}{Code}
         \end{highlights}
     \end{onecolentry}
     \end{projectentry}
@@ -1322,7 +1386,7 @@
         \textit{FCFS, SJF, SRTF, RR, MLFQ (RR + FCFS), Priority (Preemptive and Non-preemptive), G52OSC Operating Systems and Concurrency}
         \begin{highlights}
             \item Stack: C, Cmake
-            \item Access: \hrefWithoutArrow{https://github.com/josephchay/G52OSC-osc-cpu-schedulers}{Code}, \hrefWithoutArrow{https://github.com/josephchay/G52OSC-osc-cpu-shcedulers-web}{Demo}
+            \item Access: \hrefWithoutArrow{https://github.com/josephchay/G52OSC-cpu-schedulers}{Code}, \hrefWithoutArrow{https://github.com/josephchay/G52OSC-cpu-shcedulers-web}{Demo}
         \end{highlights}
     \end{onecolentry}
     \end{projectentry}
@@ -1377,23 +1441,7 @@
     \end{projectentry}
 
     % % INTERESTS AND ACTIVITIES
-    % \section{Interests and Activities}
-    
-    % \begin{firstprojectentry}
-    % \begin{twocolentry}{
-    %     \textit{Sep 2026 -- present}
-    % }
-    %     \textbf{Media Albums, Organization}
-    % \end{twocolentry}
-    % \vspace{0.10cm}
-    % \begin{onecolentry}
-    %     \textit{Traditionizing and Culturing, Documentings, Controversies, Examples}
-    %     \begin{highlights}
-    %         \item Intention: Spiritualizing perspectives, Analyzing media and gossips, Grouping similars
-    %         \item Access: \hrefWithoutArrow{https://discord.gg/hqc6HCpH2}{Library}, \hrefWithoutArrow{https://discord.gg/XKzACYN85}{Library 2}
-    %     \end{highlights}
-    % \end{onecolentry}
-    % \end{firstprojectentry}
+    % \section{Endeavours}
     
     % \begin{projectentry}
     % \begin{twocolentry}{

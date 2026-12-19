@@ -1,4 +1,4 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % =========================================================
 % PACKAGES
@@ -11,10 +11,10 @@
 
 \usepackage[
     a4paper,
-    top=23mm,
-    bottom=22mm,
-    left=22mm,
-    right=22mm
+    top=15mm,
+    bottom=15mm,
+    left=20mm,
+    right=20mm
 ]{geometry}
 
 \usepackage{xcolor}
@@ -50,15 +50,15 @@
 % REUSABLE FORMATTING
 % =========================================================
 
-\newcommand{\smallgap}{\vspace{2mm}}
-\newcommand{\paragraphgap}{\vspace{6mm}}
-\newcommand{\sectiongap}{\vspace{10mm}}
+\newcommand{\smallgap}{\vspace{1mm}}
+\newcommand{\paragraphgap}{\vspace{3mm}}
+\newcommand{\sectiongap}{\vspace{5mm}}
 
-\newcommand{\contacttext}[1]{%
-    {\small\color{secondary}#1}%
+\newcommand{\contacttext}[1]{
+    {\small\color{secondary}#1}
 }
 
-\newcommand{\bodytext}[1]{%
+\newcommand{\bodytext}[1]{
     #1\par
 }
 
@@ -66,24 +66,24 @@
 % SENDER INFORMATION
 % =========================================================
 
-\newcommand{\sendername}{Ibrahim Otter}
-\newcommand{\senderrole}{Warehouse Assistant}
+\newcommand{\sendername}{Joseph Chay}
+\newcommand{\senderrole}{{SENDERROLE}}
 
-\newcommand{\senderaddress}{Estuary Drive 12}
-\newcommand{\sendercity}{22850 Riverside}
-\newcommand{\senderphone}{1 23 456 789}
-\newcommand{\senderemail}{please@otter.me}
+\newcommand{\senderaddress}{15, Jalan Tar Timur 6}
+\newcommand{\sendercity}{48000 Rawang, Selangor, Malaysia}
+\newcommand{\senderphone}{+60 16 313 9132}
+\newcommand{\senderemail}{josephemmanuelchay@gmail.com}
 
 % =========================================================
 % RECIPIENT INFORMATION
 % =========================================================
 
-\newcommand{\companyname}{River Tech}
+\newcommand{\companyname}{{COMPANYNAME}}
 \newcommand{\recipientname}{Hiring Manager}
-\newcommand{\recipientaddress}{Main Street 127}
-\newcommand{\recipientcity}{87630 Waterfall}
+\newcommand{\recipientaddress}{{RECIPIENTADDRESS}}
+\newcommand{\recipientcity}{{RECIPIENTCITY}}
 
-\newcommand{\recipientdetails}{%
+\newcommand{\recipientdetails}{
     \companyname\\
     \recipientname\\
     \recipientaddress\\
@@ -94,11 +94,12 @@
 % APPLICATION INFORMATION
 % =========================================================
 
-\newcommand{\jobtitle}{Warehouse Assistant}
-\newcommand{\companyindustry}{plumbing supplies}
+\newcommand{\jobtitle}{\senderrole}
+\newcommand{\companyindustry}{{COMPANYINDUSTRY}}
 
-\newcommand{\applicationtitle}{%
-    Application as \jobtitle\ at \companyname
+\newcommand{\applicationtitle}{
+    % Application as \jobtitle\ at \companyname
+    Application as \jobtitle
 }
 
 \newcommand{\salutation}{Dear Sir or Madam,}
@@ -114,8 +115,8 @@
 % SIGNATURE CONFIGURATION
 % =========================================================
 
-\newcommand{\signatureimage}{sample-sig-cropped.png}
-\newcommand{\signaturewidth}{3.5cm}
+\newcommand{\signatureimage}{signature-cropped.png}
+\newcommand{\signaturewidth}{3cm}
 
 % =========================================================
 % DOCUMENT
@@ -193,42 +194,48 @@
 \paragraphgap
 
 \bodytext{
-    I am writing to express my interest in the \jobtitle\
-    position at \companyname, a leading supplier of
-    \companyindustry. With previous experience in warehouse
-    operations, I am confident in my ability to contribute
-    effectively to your team's daily operations.
+    I am writing to express my interest in the \jobtitle\ position
+    % at \companyname, a company operating within the
+    at \companyname,
+    \companyindustry \ sector. With background experience in toolkiting and
+    automation scripting, alongside full-stack development
+    across frontend and backend technologies, I am confident
+    in my ability to contribute to your technical operations
+    and development initiatives.
 }
 
 \paragraphgap
 
 \bodytext{
-    During my previous employment at Crane \& Jenkins, my
-    responsibilities included receiving and dispatching products,
-    preparing customer orders, sorting and organizing inventory,
-    conducting stock checks, and maintaining workplace safety
-    standards. These responsibilities strengthened my
-    organizational skills, attention to detail, and ability to
-    work efficiently within a warehouse environment.
+    During my employment at IPS Software Sdn. Bhd., 
+    I contributed to responsive web and mobile applications
+    for enterprise clients, and designed, modified, and maintained
+    software applications, and on the side mentored interns. I also integrated third-party APIs and
+    worked with RESTful services using Postman. Previously, during
+    my cybersecurity internship at Spectrum Edge Sdn. Bhd.,
+    I participated in security proof-of-concept projects, configured
+    firewall rules and security policies, and developed Python
+    scripts for Fortinet configuration conversions. These
+    experiences strengthened my programming, problem-solving,
+    and collaborative development capabilities.
 }
 
 \paragraphgap
 
 \bodytext{
-    I also place considerable importance on workplace safety
-    and responsible working practices. This is a value I take
-    seriously both professionally and personally, shaped in
-    part by my family's experience with a warehouse-related
-    accident.
+    Beyond technical expertise that translate into opportunities,
+    I also place considerable importance
+    on workplace safety, effective communication, and work motivation.
+    These values I carry along into team collaborations, and project managements.
 }
 
 \paragraphgap
 
 \bodytext{
-    I would welcome the opportunity to contribute my experience
+    I would welcome further correspondence to contribute my experience
     and dedication to \companyname. Thank you for your time and
-    consideration. I look forward to the opportunity to discuss
-    my application further.
+    consideration. I look forward to discussing my application
+    further.
 }
 
 % =========================================================
